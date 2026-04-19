@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<settings version="1.0">
+    <section id="general">
+        <category id="general" label="General">
+            <group id="1">
+                <setting id="autostart" type="boolean">
+                    <label>Show on startup</label>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+            </group>
+        </category>
+    </section>
+</settings>
